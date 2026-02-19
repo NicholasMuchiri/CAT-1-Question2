@@ -20,15 +20,15 @@ class StudentRecord {
 
 public class StudentApp {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        Scanner input = new Scanner(System.in);
         System.out.print("Enter Student ID: ");
-        String id = sc.nextLine();
+        String studentID = input.nextLine();
         System.out.print("Enter Name: ");
-        String name = sc.nextLine();
+        String name = input.nextLine();
         System.out.print("Enter Course: ");
-        String course = sc.nextLine();
+        String course = input.nextLine();
 
-        StudentRecord student = new StudentRecord(id, name, course);
+        StudentRecord student = new StudentRecord(studentID, name, course);
         student.displayInfo();
     }
 }

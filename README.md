@@ -1,2 +1,1 @@
-# CAT-Section-B-question-1
-# CAT-section-B-question-2
+# CAT-1-Section-B-Question2.java
